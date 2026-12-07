@@ -13656,7 +13656,7 @@
       "Parameters": "16,384",
       "Outputs": "6 x 5-pin XLR",
       "Note": "Folded; deeper in use",
-      "Source": "grandMA3 light — 854 x 539 x 181 mm folded, 33 kg"
+      "Source": "grandMA3 light \u2014 854 x 539 x 181 mm folded, 33 kg"
     },
     "tags": [
       "researched"
@@ -13705,7 +13705,7 @@
     "specifications": {
       "Channels": "72",
       "Type": "Digital mixing console",
-      "Source": "DiGiCo SD12 data sheet — 1124 x 795 x 389 mm, 42 kg"
+      "Source": "DiGiCo SD12 data sheet \u2014 1124 x 795 x 389 mm, 42 kg"
     },
     "tags": [
       "researched"
@@ -16497,7 +16497,7 @@
     "category": "moving-light",
     "weightLb": 72.9,
     "specifications": {
-      "Source": "Chauvet Maverick MK3 Spot — weight published, footprint not found",
+      "Source": "Chauvet Maverick MK3 Spot \u2014 weight published, footprint not found",
       "Colour": "CMY"
     },
     "tags": [
@@ -18129,7 +18129,7 @@
     },
     "weightLb": 14.4,
     "specifications": {
-      "Source": "Martin MAC Aura XB specifications — 302 mm across yoke, 163 mm head depth, 6.5 kg",
+      "Source": "Martin MAC Aura XB specifications \u2014 302 mm across yoke, 163 mm head depth, 6.5 kg",
       "Type": "Moving head wash with zoom"
     },
     "tags": [
@@ -18242,7 +18242,7 @@
     },
     "weightLb": 79.4,
     "specifications": {
-      "Source": "Robe BMFL Spot datasheet — 483 x 335 x 813 mm, 36 kg",
+      "Source": "Robe BMFL Spot datasheet \u2014 483 x 335 x 813 mm, 36 kg",
       "Type": "Moving head spot"
     },
     "tags": [
@@ -19753,7 +19753,7 @@
       "Brightness": "31,000 lumens",
       "Resolution": "4K UHD / WQXGA",
       "Light": "3-chip DLP laser phosphor",
-      "Source": "Barco UDX-4K32 spec sheet — 660 x 830 x 350 mm, 92 kg"
+      "Source": "Barco UDX-4K32 spec sheet \u2014 660 x 830 x 350 mm, 92 kg"
     },
     "tags": [
       "researched",
@@ -25364,7 +25364,7 @@
       "Type": "3-way passive line array",
       "Dispersion": "80 degrees",
       "Max SPL": "142 dB",
-      "Source": "d&b V-Series brochure — 310 x 700 x 460 mm (H x W x D), 34 kg"
+      "Source": "d&b V-Series brochure \u2014 310 x 700 x 460 mm (H x W x D), 34 kg"
     },
     "tags": [
       "researched",
@@ -25406,7 +25406,7 @@
       "Type": "3-way active line array",
       "Low frequency": "Dual 12 inch",
       "Max SPL": "147 dB",
-      "Source": "L-Acoustics K2 specifications — 1350 x 350 x 520 mm, 56 kg"
+      "Source": "L-Acoustics K2 specifications \u2014 1350 x 350 x 520 mm, 56 kg"
     },
     "tags": [
       "researched",
@@ -25447,7 +25447,7 @@
     "specifications": {
       "Type": "Compact linear line array",
       "Power": "Self-powered",
-      "Source": "Meyer Sound LEOPARD datasheet — 26.93 x 11.11 x 21.66 in, 75 lb"
+      "Source": "Meyer Sound LEOPARD datasheet \u2014 26.93 x 11.11 x 21.66 in, 75 lb"
     },
     "tags": [
       "researched",
@@ -31069,7 +31069,7 @@
     "id": "gp:truss:global-truss-f34-1-64ft",
     "manufacturer": "Global Truss",
     "model": "F34 1.64 ft",
-    "name": "Global Truss F34 12\" — 1.64 ft",
+    "name": "Global Truss F34 12\" \u2014 1.64 ft",
     "category": "truss",
     "dimensions": {
       "width": 196.8,
@@ -31080,7 +31080,7 @@
       "Section": "12 inch square",
       "Tube": "2 inch OD",
       "Bracing": "20 mm diagonal",
-      "Source": "Global Truss F34 — 290 mm (11.42 in) across, 50 mm OD main tube"
+      "Source": "Global Truss F34 \u2014 290 mm (11.42 in) across, 50 mm OD main tube"
     },
     "tags": [
       "researched",
@@ -31128,7 +31128,7 @@
     "id": "gp:truss:global-truss-f34-3-28ft",
     "manufacturer": "Global Truss",
     "model": "F34 3.28 ft",
-    "name": "Global Truss F34 12\" — 3.28 ft",
+    "name": "Global Truss F34 12\" \u2014 3.28 ft",
     "category": "truss",
     "dimensions": {
       "width": 393.6,
@@ -31139,7 +31139,7 @@
       "Section": "12 inch square",
       "Tube": "2 inch OD",
       "Bracing": "20 mm diagonal",
-      "Source": "Global Truss F34 — 290 mm (11.42 in) across, 50 mm OD main tube"
+      "Source": "Global Truss F34 \u2014 290 mm (11.42 in) across, 50 mm OD main tube"
     },
     "tags": [
       "researched",
@@ -31205,7 +31205,7 @@
     "id": "gp:truss:global-truss-f34-4-92ft",
     "manufacturer": "Global Truss",
     "model": "F34 4.92 ft",
-    "name": "Global Truss F34 12\" — 4.92 ft",
+    "name": "Global Truss F34 12\" \u2014 4.92 ft",
     "category": "truss",
     "dimensions": {
       "width": 590.4,
@@ -31216,7 +31216,7 @@
       "Section": "12 inch square",
       "Tube": "2 inch OD",
       "Bracing": "20 mm diagonal",
-      "Source": "Global Truss F34 — 290 mm (11.42 in) across, 50 mm OD main tube"
+      "Source": "Global Truss F34 \u2014 290 mm (11.42 in) across, 50 mm OD main tube"
     },
     "tags": [
       "researched",
@@ -31282,7 +31282,7 @@
     "id": "gp:truss:global-truss-f34-6-56ft",
     "manufacturer": "Global Truss",
     "model": "F34 6.56 ft",
-    "name": "Global Truss F34 12\" — 6.56 ft",
+    "name": "Global Truss F34 12\" \u2014 6.56 ft",
     "category": "truss",
     "dimensions": {
       "width": 787.2,
@@ -31293,7 +31293,7 @@
       "Section": "12 inch square",
       "Tube": "2 inch OD",
       "Bracing": "20 mm diagonal",
-      "Source": "Global Truss F34 — 290 mm (11.42 in) across, 50 mm OD main tube"
+      "Source": "Global Truss F34 \u2014 290 mm (11.42 in) across, 50 mm OD main tube"
     },
     "tags": [
       "researched",
@@ -31377,7 +31377,7 @@
     "id": "gp:truss:global-truss-f34-8-2ft",
     "manufacturer": "Global Truss",
     "model": "F34 8.2 ft",
-    "name": "Global Truss F34 12\" — 8.2 ft",
+    "name": "Global Truss F34 12\" \u2014 8.2 ft",
     "category": "truss",
     "dimensions": {
       "width": 984,
@@ -31388,7 +31388,7 @@
       "Section": "12 inch square",
       "Tube": "2 inch OD",
       "Bracing": "20 mm diagonal",
-      "Source": "Global Truss F34 — 290 mm (11.42 in) across, 50 mm OD main tube"
+      "Source": "Global Truss F34 \u2014 290 mm (11.42 in) across, 50 mm OD main tube"
     },
     "tags": [
       "researched",
@@ -31490,7 +31490,7 @@
     "id": "gp:truss:global-truss-f34-9-84ft",
     "manufacturer": "Global Truss",
     "model": "F34 9.84 ft",
-    "name": "Global Truss F34 12\" — 9.84 ft",
+    "name": "Global Truss F34 12\" \u2014 9.84 ft",
     "category": "truss",
     "dimensions": {
       "width": 1180.8,
@@ -31501,7 +31501,7 @@
       "Section": "12 inch square",
       "Tube": "2 inch OD",
       "Bracing": "20 mm diagonal",
-      "Source": "Global Truss F34 — 290 mm (11.42 in) across, 50 mm OD main tube"
+      "Source": "Global Truss F34 \u2014 290 mm (11.42 in) across, 50 mm OD main tube"
     },
     "tags": [
       "researched",
@@ -32287,5 +32287,359 @@
       "width": 181,
       "height": 1200
     }
+  },
+  {
+    "id": "gp:projector:barco-udx-w22",
+    "manufacturer": "Barco",
+    "model": "UDX-W22",
+    "name": "Barco UDX-W22",
+    "category": "projector",
+    "dimensions": {
+      "width": 259.8,
+      "depth": 326.8,
+      "height": 137.8
+    },
+    "weightLb": 193,
+    "specifications": {
+      "Brightness": "21,000 center lumens",
+      "Resolution": "WUXGA",
+      "Dimensions source": "https://www.barco.com/manuals/R5906112/bgfycg1xifo7.html"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:projector:barco-udx-4k40",
+    "manufacturer": "Barco",
+    "model": "UDX-4K40",
+    "name": "Barco UDX-4K40",
+    "category": "projector",
+    "dimensions": {
+      "width": 259.8,
+      "depth": 326.8,
+      "height": 137.8
+    },
+    "weightLb": 202,
+    "specifications": {
+      "Brightness": "37,500 center lumens",
+      "Resolution": "4K UHD",
+      "Dimensions source": "https://www.barco.com/manuals/R5906112/o7imrw4wd1q2.html"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:projector:panasonic-pt-rq35k",
+    "manufacturer": "Panasonic",
+    "model": "PT-RQ35K",
+    "name": "Panasonic PT-RQ35K",
+    "category": "projector",
+    "dimensions": {
+      "width": 235.4,
+      "depth": 307.1,
+      "height": 139.0
+    },
+    "weightLb": 153.9,
+    "specifications": {
+      "Brightness": "30,500 lumens",
+      "Resolution": "4K",
+      "Dimensions source": "https://docs.connect.panasonic.com/projector/products/rq35k/spec/"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:moving-light:high-end-systems-solaframe-750",
+    "manufacturer": "High End Systems",
+    "model": "SolaFrame 750",
+    "name": "High End Systems SolaFrame 750",
+    "category": "moving-light",
+    "dimensions": {
+      "width": 175.2,
+      "depth": 127.2,
+      "height": 261.7
+    },
+    "weightLb": 63,
+    "specifications": {
+      "Type": "LED moving head with framing shutters",
+      "Dimensions source": "https://cdn.shopify.com/s/files/1/2260/0347/files/SolaFrame750-datasheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:moving-light:high-end-systems-solaframe-1000",
+    "manufacturer": "High End Systems",
+    "model": "SolaFrame 1000",
+    "name": "High End Systems SolaFrame 1000",
+    "category": "moving-light",
+    "dimensions": {
+      "width": 181.1,
+      "depth": 127.6,
+      "height": 285.8
+    },
+    "weightLb": 69.9,
+    "specifications": {
+      "Type": "LED moving head with framing shutters",
+      "Dimensions source": "https://cdn.shopify.com/s/files/1/2260/0347/files/SolaFrame_1000_Datasheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:moving-light:high-end-systems-solaframe-3000",
+    "manufacturer": "High End Systems",
+    "model": "SolaFrame 3000",
+    "name": "High End Systems SolaFrame 3000",
+    "category": "moving-light",
+    "dimensions": {
+      "width": 193.3,
+      "depth": 144.9,
+      "height": 323.2
+    },
+    "weightLb": 106,
+    "specifications": {
+      "Type": "LED moving head with framing shutters",
+      "Dimensions source": "https://cdn.shopify.com/s/files/1/2260/0347/files/SolaFrame_3000_Datasheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-52x92",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 52\" x 92\"",
+    "name": "Fastfold 16:9 4'4\" x 7'8\"",
+    "category": "screen",
+    "dimensions": {
+      "width": 960,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "4'4\" x 7'8\" (H x W)",
+      "Overall width": "8'",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://fullcompass.com/common/files/22885-DaLiteFastFoldDeluxeScreenSystemProductDatasheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-58x104",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 58\" x 104\"",
+    "name": "Fastfold 16:9 4'10\" x 8'8\"",
+    "category": "screen",
+    "dimensions": {
+      "width": 1080,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "4'10\" x 8'8\" (H x W)",
+      "Overall width": "9'",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://fullcompass.com/common/files/22885-DaLiteFastFoldDeluxeScreenSystemProductDatasheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-65x116",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 65\" x 116\"",
+    "name": "Fastfold 16:9 5'5\" x 9'8\"",
+    "category": "screen",
+    "dimensions": {
+      "width": 1200,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "5'5\" x 9'8\" (H x W)",
+      "Overall width": "10'",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://fullcompass.com/common/files/22885-DaLiteFastFoldDeluxeScreenSystemProductDatasheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-79x140",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 79\" x 140\"",
+    "name": "Fastfold 16:9 6'7\" x 11'8\"",
+    "category": "screen",
+    "dimensions": {
+      "width": 1440,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "6'7\" x 11'8\" (H x W)",
+      "Overall width": "12'",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://fullcompass.com/common/files/22885-DaLiteFastFoldDeluxeScreenSystemProductDatasheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-92x164",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 92\" x 164\"",
+    "name": "Fastfold 16:9 7'8\" x 13'8\"",
+    "category": "screen",
+    "dimensions": {
+      "width": 1680,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "7'8\" x 13'8\" (H x W)",
+      "Overall width": "14'",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://fullcompass.com/common/files/22885-DaLiteFastFoldDeluxeScreenSystemProductDatasheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-90x160",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 90\" x 160\"",
+    "name": "Fastfold 16:9 7'6\" x 13'4\"",
+    "category": "screen",
+    "dimensions": {
+      "width": 1720,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "7'6\" x 13'4\" (H x W)",
+      "Overall width": "14'4\"",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://www.fullcompass.com/common/files/20927-DaLiteHeavyDutyFastFoldDeluxeSpecSheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-108x192",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 108\" x 192\"",
+    "name": "Fastfold 16:9 9' x 16'",
+    "category": "screen",
+    "dimensions": {
+      "width": 2040,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "9' x 16' (H x W)",
+      "Overall width": "17'",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://www.fullcompass.com/common/files/20927-DaLiteHeavyDutyFastFoldDeluxeSpecSheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-126x224",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 126\" x 224\"",
+    "name": "Fastfold 16:9 10'6\" x 18'8\"",
+    "category": "screen",
+    "dimensions": {
+      "width": 2360,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "10'6\" x 18'8\" (H x W)",
+      "Overall width": "19'8\"",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://www.fullcompass.com/common/files/20927-DaLiteHeavyDutyFastFoldDeluxeSpecSheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-135x240",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 135\" x 240\"",
+    "name": "Fastfold 16:9 11'3\" x 20'",
+    "category": "screen",
+    "dimensions": {
+      "width": 2520,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "11'3\" x 20' (H x W)",
+      "Overall width": "21'",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://www.fullcompass.com/common/files/20927-DaLiteHeavyDutyFastFoldDeluxeSpecSheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-144x256",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 144\" x 256\"",
+    "name": "Fastfold 16:9 12' x 21'4\"",
+    "category": "screen",
+    "dimensions": {
+      "width": 2680,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "12' x 21'4\" (H x W)",
+      "Overall width": "22'4\"",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://www.fullcompass.com/common/files/20927-DaLiteHeavyDutyFastFoldDeluxeSpecSheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
+  },
+  {
+    "id": "gp:screen:fastfold-16x9-162x288",
+    "manufacturer": "Da-Lite",
+    "model": "Fast-Fold Deluxe 16:9 162\" x 288\"",
+    "name": "Fastfold 16:9 13'6\" x 24'",
+    "category": "screen",
+    "dimensions": {
+      "width": 3000,
+      "depth": 30
+    },
+    "specifications": {
+      "Format": "16:9 (HDTV)",
+      "Viewing area": "13'6\" x 24' (H x W)",
+      "Overall width": "25'",
+      "Plan depth": "3in screen frame; legs not drawn",
+      "Dimensions source": "https://www.fullcompass.com/common/files/20927-DaLiteHeavyDutyFastFoldDeluxeSpecSheet.pdf"
+    },
+    "tags": [
+      "researched"
+    ]
   }
 ]
